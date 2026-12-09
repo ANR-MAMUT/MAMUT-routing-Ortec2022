@@ -2,6 +2,10 @@
 
 All notable changes to the Ortec2022 family are recorded here. The family had no changelog before the entry below.
 
+## 2026-12-09
+
+- Accept 13 improved VRPTW MonoCost records from InfinitySpeed in [issue #1](https://github.com/ANR-MAMUT/MAMUT-routing-Ortec2022/issues/1). All retain their previous route counts. The improvement for `2e2ef021` applies to the curated MAMUT-routing instance with the repaired customer time window. [Verification record](contributions/2026-12-09-issue-1.json).
+
 ## 2026-11: family repository
 
 - The family, tracked until now directly in the main MAMUT-routing repository, becomes the repository `MAMUT-routing-Ortec2022`, mounted in MAMUT-routing at `benchmarks/Ortec2022`. Its history is extracted from the history of the main repository, under the directory of its problem type. `history/` holds the map from the former to the new commit identifiers.

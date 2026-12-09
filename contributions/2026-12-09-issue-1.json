@@ -1,0 +1,428 @@
+{
+  "issue": "https://github.com/ANR-MAMUT/MAMUT-routing-Ortec2022/issues/1",
+  "contributor": "InfinitySpeed",
+  "baseline_commit": "204a9b7cb73e84825f03ccb304b45a74967c9092",
+  "submission_commit": "8895ffff554f64ed5578ddba4707652db851cfc4",
+  "checker": "mamut-routing-lib 0.13.0",
+  "backends": [
+    "native",
+    "python",
+    "independent integer replay"
+  ],
+  "evaluation_profile": "binary64-exact-v1",
+  "grid5000": {
+    "job": 7131861,
+    "node": "gros-73.nancy.grid5000.fr",
+    "python": "3.13.5"
+  },
+  "solutions": [
+    {
+      "id_fragment": "86f2c4bf",
+      "instance": "ORTEC-VRPTW-ASYM-86f2c4bf-d1-n487-k44",
+      "instance_path": "VRPTW/final/n=400/ORTEC-VRPTW-ASYM-86f2c4bf-d1-n487-k44.vrp.json",
+      "bks_path": "VRPTW/final/n=400/ORTEC-VRPTW-ASYM-86f2c4bf-d1-n487-k44.bks.MonoCost.json",
+      "manifest_sha256": "0979796f33c8a2cf6d89d9d3ec3dc0ffcd7af4eec5ce6d7c8f35e1018e669be7",
+      "source": "https://github.com/InfinitySpeed/mathematical-results-2026-12-06/blob/8895ffff554f64ed5578ddba4707652db851cfc4/ortec2022-vrptw/routes.json",
+      "source_batch_sha256": "0fe5ffc278a047ba5db3fc529e6fdea34d59ba79d2b332e8beaa088ef8500e8c",
+      "routes": 22,
+      "capacity": 160,
+      "previous": {
+        "numerator": "241552",
+        "denominator": "1"
+      },
+      "accepted": {
+        "numerator": "241544",
+        "denominator": "1"
+      },
+      "saving": 8,
+      "max_load": {
+        "previous": 160,
+        "accepted": 160
+      },
+      "latest_depot_return": {
+        "previous": 33579,
+        "accepted": 33579
+      },
+      "previous_bks_sha256": "8f8bf79495b2fcbb7da8b8397351139d8e6c44200ce22e7c79127058b7a6ccbe",
+      "accepted_bks_sha256": "90508a638f5120ab7f92d74627647a77fa233b683653e96f38448aa09912491e"
+    },
+    {
+      "id_fragment": "c7de4e2f",
+      "instance": "ORTEC-VRPTW-ASYM-c7de4e2f-d1-n471-k34",
+      "instance_path": "VRPTW/final/n=400/ORTEC-VRPTW-ASYM-c7de4e2f-d1-n471-k34.vrp.json",
+      "bks_path": "VRPTW/final/n=400/ORTEC-VRPTW-ASYM-c7de4e2f-d1-n471-k34.bks.MonoCost.json",
+      "manifest_sha256": "48cd2560d0570af2279cc343fb6e406194a7cc6625922693dcefa113db67cb2b",
+      "source": "https://github.com/InfinitySpeed/mathematical-results-2026-12-06/blob/8895ffff554f64ed5578ddba4707652db851cfc4/ortec2022-vrptw/routes.json",
+      "source_batch_sha256": "0fe5ffc278a047ba5db3fc529e6fdea34d59ba79d2b332e8beaa088ef8500e8c",
+      "routes": 21,
+      "capacity": 145,
+      "previous": {
+        "numerator": "191528",
+        "denominator": "1"
+      },
+      "accepted": {
+        "numerator": "191503",
+        "denominator": "1"
+      },
+      "saving": 25,
+      "max_load": {
+        "previous": 145,
+        "accepted": 145
+      },
+      "latest_depot_return": {
+        "previous": 33597,
+        "accepted": 33597
+      },
+      "previous_bks_sha256": "e49cd509e261cac8499e51e5825707e3a74032d34600e50f57a5aa927964b312",
+      "accepted_bks_sha256": "a142cc6ae58f19b45189b29540e49ede05dbc82bc5e859c1f9ab6c5ef3d2a272"
+    },
+    {
+      "id_fragment": "4154709c",
+      "instance": "ORTEC-VRPTW-ASYM-4154709c-d1-n375-k24",
+      "instance_path": "VRPTW/final/n=300/ORTEC-VRPTW-ASYM-4154709c-d1-n375-k24.vrp.json",
+      "bks_path": "VRPTW/final/n=300/ORTEC-VRPTW-ASYM-4154709c-d1-n375-k24.bks.MonoCost.json",
+      "manifest_sha256": "3ed80f6258fc168f03425cae85fec1ebc680e18a5c5edbbfe0ad900202511d82",
+      "source": "https://github.com/InfinitySpeed/mathematical-results-2026-12-06/blob/8895ffff554f64ed5578ddba4707652db851cfc4/ortec2022-vrptw/routes.json",
+      "source_batch_sha256": "0fe5ffc278a047ba5db3fc529e6fdea34d59ba79d2b332e8beaa088ef8500e8c",
+      "routes": 20,
+      "capacity": 160,
+      "previous": {
+        "numerator": "260855",
+        "denominator": "1"
+      },
+      "accepted": {
+        "numerator": "260845",
+        "denominator": "1"
+      },
+      "saving": 10,
+      "max_load": {
+        "previous": 158,
+        "accepted": 158
+      },
+      "latest_depot_return": {
+        "previous": 38650,
+        "accepted": 38650
+      },
+      "previous_bks_sha256": "5b973bd6f2c5fce9fffa5ef6b1963838f1baca84ded555e537a9ef02565a0a4f",
+      "accepted_bks_sha256": "72aba87bd987a1403b223f74643ed134ca6ceb35b3ebf4d9834655e23aaabbf0"
+    },
+    {
+      "id_fragment": "067d6ec2",
+      "instance": "ORTEC-VRPTW-ASYM-067d6ec2-d1-n364-k22",
+      "instance_path": "VRPTW/final/n=300/ORTEC-VRPTW-ASYM-067d6ec2-d1-n364-k22.vrp.json",
+      "bks_path": "VRPTW/final/n=300/ORTEC-VRPTW-ASYM-067d6ec2-d1-n364-k22.bks.MonoCost.json",
+      "manifest_sha256": "e1933f0ee66e0e70056ef27f40483965e26eee0085a420b48829b89ee3b61b31",
+      "source": "https://github.com/InfinitySpeed/mathematical-results-2026-12-06/blob/8895ffff554f64ed5578ddba4707652db851cfc4/ortec2022-vrptw/routes.json",
+      "source_batch_sha256": "0fe5ffc278a047ba5db3fc529e6fdea34d59ba79d2b332e8beaa088ef8500e8c",
+      "routes": 19,
+      "capacity": 135,
+      "previous": {
+        "numerator": "174405",
+        "denominator": "1"
+      },
+      "accepted": {
+        "numerator": "174384",
+        "denominator": "1"
+      },
+      "saving": 21,
+      "max_load": {
+        "previous": 135,
+        "accepted": 135
+      },
+      "latest_depot_return": {
+        "previous": 37001,
+        "accepted": 37001
+      },
+      "previous_bks_sha256": "fccef8c3e4fe2815e33029e4d48b96a4037ae4825908cd37c26a30db9808a471",
+      "accepted_bks_sha256": "853bc0740584be200fabaf30219070e2903b4bf8a7e637d9afb0b8fc3bf02207"
+    },
+    {
+      "id_fragment": "9d100d94",
+      "instance": "ORTEC-VRPTW-ASYM-9d100d94-d1-n409-k25",
+      "instance_path": "VRPTW/public/n=400/ORTEC-VRPTW-ASYM-9d100d94-d1-n409-k25.vrp.json",
+      "bks_path": "VRPTW/public/n=400/ORTEC-VRPTW-ASYM-9d100d94-d1-n409-k25.bks.MonoCost.json",
+      "manifest_sha256": "7a72412702205664b52b642c299a68bad278f0986647316be07921ce24101056",
+      "source": "https://github.com/InfinitySpeed/mathematical-results-2026-12-06/blob/8895ffff554f64ed5578ddba4707652db851cfc4/ortec2022-vrptw/routes-addendum.json",
+      "source_batch_sha256": "81c09c373491fafbe6c5b87af51ddfc44f3d02289d30c3d556f447e5f385f9f6",
+      "routes": 22,
+      "capacity": 135,
+      "previous": {
+        "numerator": "238064",
+        "denominator": "1"
+      },
+      "accepted": {
+        "numerator": "238052",
+        "denominator": "1"
+      },
+      "saving": 12,
+      "max_load": {
+        "previous": 134,
+        "accepted": 134
+      },
+      "latest_depot_return": {
+        "previous": 36015,
+        "accepted": 36015
+      },
+      "previous_bks_sha256": "dd3e98d40f4f942e5f09bb1de31d17e0914cf9d6ce02cdf2164d7920773d52fe",
+      "accepted_bks_sha256": "b6c984b52381fcc11f1369ca5a5a1033a8e51bdad8a41b343cac1198dfe96886"
+    },
+    {
+      "id_fragment": "e260d9dc",
+      "instance": "ORTEC-VRPTW-ASYM-e260d9dc-d1-n480-k45",
+      "instance_path": "VRPTW/public/n=400/ORTEC-VRPTW-ASYM-e260d9dc-d1-n480-k45.vrp.json",
+      "bks_path": "VRPTW/public/n=400/ORTEC-VRPTW-ASYM-e260d9dc-d1-n480-k45.bks.MonoCost.json",
+      "manifest_sha256": "187fa0ff2cd31b52575805d39c89bed5ba67103521970127330ee9c7e0c66096",
+      "source": "https://github.com/InfinitySpeed/mathematical-results-2026-12-06/blob/8895ffff554f64ed5578ddba4707652db851cfc4/ortec2022-vrptw/routes-addendum.json",
+      "source_batch_sha256": "81c09c373491fafbe6c5b87af51ddfc44f3d02289d30c3d556f447e5f385f9f6",
+      "routes": 23,
+      "capacity": 160,
+      "previous": {
+        "numerator": "231793",
+        "denominator": "1"
+      },
+      "accepted": {
+        "numerator": "231753",
+        "denominator": "1"
+      },
+      "saving": 40,
+      "max_load": {
+        "previous": 160,
+        "accepted": 160
+      },
+      "latest_depot_return": {
+        "previous": 33564,
+        "accepted": 33564
+      },
+      "previous_bks_sha256": "eeb3331ae924fc4b3fca42b9eb6151253403b4581a7a07f3c65743be96dd5431",
+      "accepted_bks_sha256": "8318e8aba50b9175618e9a7ef3fc74ca03b3372e64448edddae8af14d3a0665b"
+    },
+    {
+      "id_fragment": "effcce2d",
+      "instance": "ORTEC-VRPTW-ASYM-effcce2d-d1-n408-k20",
+      "instance_path": "VRPTW/public/n=400/ORTEC-VRPTW-ASYM-effcce2d-d1-n408-k20.vrp.json",
+      "bks_path": "VRPTW/public/n=400/ORTEC-VRPTW-ASYM-effcce2d-d1-n408-k20.bks.MonoCost.json",
+      "manifest_sha256": "04460528f2d67a4541f17c863ceccd680391cf34a4c45f70814116a93078d150",
+      "source": "https://github.com/InfinitySpeed/mathematical-results-2026-12-06/blob/8895ffff554f64ed5578ddba4707652db851cfc4/ortec2022-vrptw/routes-addendum.json",
+      "source_batch_sha256": "81c09c373491fafbe6c5b87af51ddfc44f3d02289d30c3d556f447e5f385f9f6",
+      "routes": 20,
+      "capacity": 145,
+      "previous": {
+        "numerator": "122825",
+        "denominator": "1"
+      },
+      "accepted": {
+        "numerator": "122738",
+        "denominator": "1"
+      },
+      "saving": 87,
+      "max_load": {
+        "previous": 145,
+        "accepted": 145
+      },
+      "latest_depot_return": {
+        "previous": 32925,
+        "accepted": 32925
+      },
+      "previous_bks_sha256": "52c705c0f41a436a829d3c2c05d1323f3d34a4bfef852689dfc5ae8749c898c8",
+      "accepted_bks_sha256": "29f7a7a6bdccd16b7faa99f29bf32ea7fdd65d050a8b2de3cc67c9c346ea0eef"
+    },
+    {
+      "id_fragment": "2e2ef021",
+      "instance": "ORTEC-VRPTW-ASYM-2e2ef021-d1-n210-k17",
+      "instance_path": "VRPTW/public/n=200/ORTEC-VRPTW-ASYM-2e2ef021-d1-n210-k17.vrp.json",
+      "bks_path": "VRPTW/public/n=200/ORTEC-VRPTW-ASYM-2e2ef021-d1-n210-k17.bks.MonoCost.json",
+      "manifest_sha256": "737813458cb11fd9fe2e0deedcfed4cd3621402aa1cf4f097f6ad37159b6def5",
+      "source": "https://github.com/InfinitySpeed/mathematical-results-2026-12-06/blob/8895ffff554f64ed5578ddba4707652db851cfc4/ortec2022-vrptw/routes-batch3.json",
+      "source_batch_sha256": "8ee117d7abc2f59d180bb9ceef0744e459fa3eff1264bf8fb5d7c702c0781c91",
+      "routes": 14,
+      "capacity": 200,
+      "previous": {
+        "numerator": "198614",
+        "denominator": "1"
+      },
+      "accepted": {
+        "numerator": "197058",
+        "denominator": "1"
+      },
+      "saving": 1556,
+      "max_load": {
+        "previous": 162,
+        "accepted": 160
+      },
+      "latest_depot_return": {
+        "previous": 34009,
+        "accepted": 33576
+      },
+      "previous_bks_sha256": "3cd11239d28f551aa5c5727f19066f73748e1c19d0942b9cd431bbd8a6f276b8",
+      "curation": {
+        "customer": 210,
+        "original_window": [
+          8400,
+          11700
+        ],
+        "curated_window": [
+          8400,
+          13378
+        ],
+        "service_start": 13378
+      },
+      "accepted_bks_sha256": "61c55612fab5ae4b39035745e6ac227c87f2af607879dea2c80c60c8411eeee2"
+    },
+    {
+      "id_fragment": "fd32ebe8",
+      "instance": "ORTEC-VRPTW-ASYM-fd32ebe8-d1-n201-k15",
+      "instance_path": "VRPTW/public/n=200/ORTEC-VRPTW-ASYM-fd32ebe8-d1-n201-k15.vrp.json",
+      "bks_path": "VRPTW/public/n=200/ORTEC-VRPTW-ASYM-fd32ebe8-d1-n201-k15.bks.MonoCost.json",
+      "manifest_sha256": "5dc3229649b353c4584fc47154b2f511d1be5a532cd2607bc09c674b4408a226",
+      "source": "https://github.com/InfinitySpeed/mathematical-results-2026-12-06/blob/8895ffff554f64ed5578ddba4707652db851cfc4/ortec2022-vrptw/routes-batch3.json",
+      "source_batch_sha256": "8ee117d7abc2f59d180bb9ceef0744e459fa3eff1264bf8fb5d7c702c0781c91",
+      "routes": 13,
+      "capacity": 125,
+      "previous": {
+        "numerator": "127913",
+        "denominator": "1"
+      },
+      "accepted": {
+        "numerator": "127844",
+        "denominator": "1"
+      },
+      "saving": 69,
+      "max_load": {
+        "previous": 125,
+        "accepted": 125
+      },
+      "latest_depot_return": {
+        "previous": 37477,
+        "accepted": 37477
+      },
+      "previous_bks_sha256": "6bea77c698203263604d6103e91d4fa0e1e76ee7afbbba247e7f5e7567416ad2",
+      "accepted_bks_sha256": "a391efcfa838e0218d2e9358f945ca477b652a9ce22d310d8c087b665839d3b1"
+    },
+    {
+      "id_fragment": "c0f56186",
+      "instance": "ORTEC-VRPTW-ASYM-c0f56186-d1-n499-k31",
+      "instance_path": "VRPTW/public/n=400/ORTEC-VRPTW-ASYM-c0f56186-d1-n499-k31.vrp.json",
+      "bks_path": "VRPTW/public/n=400/ORTEC-VRPTW-ASYM-c0f56186-d1-n499-k31.bks.MonoCost.json",
+      "manifest_sha256": "63619eb35778a15edf8c89208614aa7d6cf8b9a07e2aae592ccc397515d0577b",
+      "source": "https://github.com/InfinitySpeed/mathematical-results-2026-12-06/blob/8895ffff554f64ed5578ddba4707652db851cfc4/ortec2022-vrptw/routes-batch4.json",
+      "source_batch_sha256": "1807e2d2a6551b6911be0e9725d9e5934cbafa2bcc7331a1bc8530bfb0706ee8",
+      "routes": 25,
+      "capacity": 135,
+      "previous": {
+        "numerator": "263488",
+        "denominator": "1"
+      },
+      "accepted": {
+        "numerator": "263410",
+        "denominator": "1"
+      },
+      "saving": 78,
+      "max_load": {
+        "previous": 135,
+        "accepted": 135
+      },
+      "latest_depot_return": {
+        "previous": 32735,
+        "accepted": 32735
+      },
+      "previous_bks_sha256": "9e98a43f4529a6211728a6d155896491b707c0822ef314614a57a258c5b19c63",
+      "accepted_bks_sha256": "408609765ba4b9b9fc9af2347271db735122d13b24719d5df3dcca8100f59a9a"
+    },
+    {
+      "id_fragment": "d86faab0",
+      "instance": "ORTEC-VRPTW-ASYM-d86faab0-d1-n281-k17",
+      "instance_path": "VRPTW/final/n=200/ORTEC-VRPTW-ASYM-d86faab0-d1-n281-k17.vrp.json",
+      "bks_path": "VRPTW/final/n=200/ORTEC-VRPTW-ASYM-d86faab0-d1-n281-k17.bks.MonoCost.json",
+      "manifest_sha256": "56162545fdc11642d3a3552deb59d176dafeb8d12258a3b6471d995fd66bbdf4",
+      "source": "https://github.com/InfinitySpeed/mathematical-results-2026-12-06/blob/8895ffff554f64ed5578ddba4707652db851cfc4/ortec2022-vrptw/routes-batch4.json",
+      "source_batch_sha256": "1807e2d2a6551b6911be0e9725d9e5934cbafa2bcc7331a1bc8530bfb0706ee8",
+      "routes": 15,
+      "capacity": 135,
+      "previous": {
+        "numerator": "165117",
+        "denominator": "1"
+      },
+      "accepted": {
+        "numerator": "165102",
+        "denominator": "1"
+      },
+      "saving": 15,
+      "max_load": {
+        "previous": 135,
+        "accepted": 135
+      },
+      "latest_depot_return": {
+        "previous": 35812,
+        "accepted": 35812
+      },
+      "previous_bks_sha256": "40b3dd7026f148e039c12b378e6d63f17417bc92c713aae10deeadba5fb9832c",
+      "accepted_bks_sha256": "502e8cb068ca722ca0364d84c337bbce221c6d933ce460b62e6918ed4dec6538"
+    },
+    {
+      "id_fragment": "d0d70aec",
+      "instance": "ORTEC-VRPTW-ASYM-d0d70aec-d1-n290-k18",
+      "instance_path": "VRPTW/public/n=200/ORTEC-VRPTW-ASYM-d0d70aec-d1-n290-k18.vrp.json",
+      "bks_path": "VRPTW/public/n=200/ORTEC-VRPTW-ASYM-d0d70aec-d1-n290-k18.bks.MonoCost.json",
+      "manifest_sha256": "ff54feb7465d4a50449d4fc60d70d5431f6e7b07d060e5ba470073040ee3783c",
+      "source": "https://github.com/InfinitySpeed/mathematical-results-2026-12-06/blob/8895ffff554f64ed5578ddba4707652db851cfc4/ortec2022-vrptw/routes-batch5.json",
+      "source_batch_sha256": "50d6fd75b3ca999829d7ef8c3790059270518b40ca73b806a8b540392af8c6b1",
+      "routes": 15,
+      "capacity": 135,
+      "previous": {
+        "numerator": "152289",
+        "denominator": "1"
+      },
+      "accepted": {
+        "numerator": "151831",
+        "denominator": "1"
+      },
+      "saving": 458,
+      "max_load": {
+        "previous": 135,
+        "accepted": 135
+      },
+      "latest_depot_return": {
+        "previous": 38927,
+        "accepted": 38927
+      },
+      "previous_bks_sha256": "68cec681b9901b7498268e18e224fa2b2bd8cbe5380a59f2a95c0ebf2509a384",
+      "accepted_bks_sha256": "e0c24e15a59d7e3b6d5524216a3b58fa2ddc422d90840ded21099203589e290e"
+    },
+    {
+      "id_fragment": "db776df3",
+      "instance": "ORTEC-VRPTW-ASYM-db776df3-d1-n322-k23",
+      "instance_path": "VRPTW/public/n=300/ORTEC-VRPTW-ASYM-db776df3-d1-n322-k23.vrp.json",
+      "bks_path": "VRPTW/public/n=300/ORTEC-VRPTW-ASYM-db776df3-d1-n322-k23.bks.MonoCost.json",
+      "manifest_sha256": "d274f7d993fb6922c2c32f8e988bf0a7f74abf9e94af382d17407e52eb5c2688",
+      "source": "https://github.com/InfinitySpeed/mathematical-results-2026-12-06/blob/8895ffff554f64ed5578ddba4707652db851cfc4/ortec2022-vrptw/routes-batch6.json",
+      "source_batch_sha256": "fe1548a76e6e3f111dabfe6cd45c6c292caf37e8fdae2cd064862de0a90d3e2b",
+      "routes": 18,
+      "capacity": 160,
+      "previous": {
+        "numerator": "227668",
+        "denominator": "1"
+      },
+      "accepted": {
+        "numerator": "227654",
+        "denominator": "1"
+      },
+      "saving": 14,
+      "max_load": {
+        "previous": 160,
+        "accepted": 160
+      },
+      "latest_depot_return": {
+        "previous": 36943,
+        "accepted": 36943
+      },
+      "previous_bks_sha256": "ea518219b5e752a26c91453d9ecda97c36462637aac08d6e11865a9471fab25f",
+      "accepted_bks_sha256": "ac537a0dcff95be0d204fe6e1d97e340bf21af159a47e332fe58bb95c9c584f3"
+    }
+  ],
+  "family_records_replayed": {
+    "final": 100,
+    "public": 250
+  },
+  "untouched_records": 337,
+  "non_bks_files_changed": 0
+}
