@@ -1,0 +1,47 @@
+{
+  "issue": "https://github.com/ANR-MAMUT/MAMUT-routing-Ortec2022/issues/2",
+  "contributor": "Junsik Back (SWANN)",
+  "baseline_commit": "517e231bac91d596b725aa8b66a47c88c2f4df73",
+  "checker": "mamut-routing-lib 0.13.0",
+  "backends": [
+    "native",
+    "python",
+    "independent integer replay"
+  ],
+  "evaluation_profile": "binary64-exact-v1",
+  "solutions": [
+    {
+      "id_fragment": "00c5356f",
+      "instance": "ORTEC-VRPTW-ASYM-00c5356f-d1-n258-k12",
+      "instance_path": "VRPTW/public/n=200/ORTEC-VRPTW-ASYM-00c5356f-d1-n258-k12.vrp.json",
+      "bks_path": "VRPTW/public/n=200/ORTEC-VRPTW-ASYM-00c5356f-d1-n258-k12.bks.MonoCost.json",
+      "manifest_sha256": "dd33f713cbcb10f2a6ee2762fab1d6cbda79081efbc75dab2dce8f4ab8132640",
+      "source": "https://github.com/ANR-MAMUT/MAMUT-routing-Ortec2022/issues/2",
+      "submission_sha256": "53cbde0071a51a1d6427b7d9b102d45423e938aa0b4988abf666e250870bb765",
+      "submission_encoding": "UTF-8 JSON code block with surrounding whitespace stripped",
+      "routes": 13,
+      "capacity": 145,
+      "previous": {
+        "numerator": "113511",
+        "denominator": "1"
+      },
+      "accepted": {
+        "numerator": "113491",
+        "denominator": "1"
+      },
+      "saving": 20,
+      "max_load": {
+        "previous": 145,
+        "accepted": 145
+      },
+      "latest_depot_return": {
+        "previous": 33232,
+        "accepted": 33232
+      },
+      "unchanged_routes": 2,
+      "shared_directed_arcs": 178,
+      "previous_bks_sha256": "1c20ce8df9193f26ed38fb64c2d34676794dfb276c1d5953b33d86e61d3e6156",
+      "accepted_bks_sha256": "9223875c6ab9728543f902328775fd33553fd4e34c7e1a2c788922af6751ce4c"
+    }
+  ]
+}

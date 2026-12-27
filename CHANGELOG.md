@@ -2,6 +2,10 @@
 
 All notable changes to the Ortec2022 family are recorded here. The family had no changelog before the entry below.
 
+## 2026-12-27
+
+Junsik Back (SWANN) improved the MonoCost record for `ORTEC-VRPTW-ASYM-00c5356f-d1-n258-k12` from 113,511 to 113,491 seconds with 13 routes. Both exact checker backends and an independent integer replay confirmed the result. [Issue #2](https://github.com/ANR-MAMUT/MAMUT-routing-Ortec2022/issues/2) · [Verification record](contributions/2026-12-27-issue-2.json)
+
 ## 2026-12-09
 
 - Accept 13 improved VRPTW MonoCost records from InfinitySpeed in [issue #1](https://github.com/ANR-MAMUT/MAMUT-routing-Ortec2022/issues/1). All retain their previous route counts. The improvement for `2e2ef021` applies to the curated MAMUT-routing instance with the repaired customer time window. [Verification record](contributions/2026-12-09-issue-1.json).
